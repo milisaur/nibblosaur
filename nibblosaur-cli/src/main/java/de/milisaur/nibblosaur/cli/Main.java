@@ -1,6 +1,7 @@
-package de.milisaur.nibblosaur;
+package de.milisaur.nibblosaur.cli;
 
 import java.util.Scanner;
+import de.milisaur.nibblosaur.core.Dino;
 
 public class Main {
   public static void main(String[] args) {

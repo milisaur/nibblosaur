@@ -1,4 +1,4 @@
-package de.milisaur.nibblosaur;
+package de.milisaur.nibblosaur.core;
 
 import java.util.Random;
 

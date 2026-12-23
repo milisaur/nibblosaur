@@ -1,4 +1,4 @@
-package de.milisaur.nibblosaur;
+package de.milisaur.nibblosaur.desktop;
 
 import javafx.animation.Animation;
 import javafx.animation.KeyFrame;
